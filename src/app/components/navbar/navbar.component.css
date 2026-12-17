@@ -1,0 +1,109 @@
+
+.nav {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0 5%;
+  height: 75px;
+  box-sizing: border-box;
+
+  /* Azul marino */
+  background: linear-gradient(135deg, #172c46 0%, #243f5b 100%);
+  color: #e8d2ad;
+
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  z-index: 1000;
+
+  justify-content: flex-start; /* Antes: space-between */
+  gap: 200px;
+
+  box-shadow: 0 3px 10px rgba(0, 0, 0, 0.25);
+}
+
+/* Logo */
+.logo {
+  display: flex;
+  align-items: center;
+  cursor: pointer;
+  margin-left: 50px;
+}
+
+.logo img {
+  width: 65px;
+  height: 65px;
+  object-fit: contain;
+  transition: transform 0.3s ease;
+  border: #c9a875 solid 2px;
+  background-color: white;
+}
+
+.logo img:hover {
+  transform: scale(1.1);
+}
+
+/* Contenedor de enlaces */
+.navbar {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  gap: 70px;
+}
+
+/* Cada enlace */
+.link {
+  position: relative;
+}
+
+.link a {
+  color: #e8d2ad;
+  text-decoration: none;
+  font-size: 1.2rem;
+  font-weight: 500;
+  cursor: pointer;
+  transition: color 0.3s ease;
+}
+
+/* Efecto hover */
+.link a:hover {
+  color: #ffffff;
+}
+
+/* Línea decorativa inferior */
+.link::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: -7px;
+  width: 0;
+  height: 2px;
+  background-color: #c9a875;
+  transition: width 0.3s ease;
+}
+
+.link:hover::after {
+  width: 100%;
+}
+
+/* Adaptación a móviles */
+@media (max-width: 768px) {
+  .nav {
+    padding: 0 3%;
+  }
+
+  .navbar {
+    gap: 12px;
+  }
+
+  .link a {
+    font-size: 0.85rem;
+  }
+
+  .logo img {
+    width: 50px;
+    height: 50px;
+  }
+}

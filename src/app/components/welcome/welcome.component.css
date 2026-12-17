@@ -1,0 +1,121 @@
+.welcome {
+  width: 100%;
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  position: relative;
+  overflow: hidden;
+}
+
+
+.welcome::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background-image: url('/img/CadizAerea.jpg');
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  opacity: 0.4;
+  z-index: 0;
+}
+
+.welcome-content {
+  position: relative;
+  z-index: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  width: 90%;
+  max-width: 1000px;
+  padding: 10px 20px;
+  color: black;
+}
+
+.welcome-content h1 {
+  font-size: clamp(4rem, 5vw, 3rem);
+  font-weight: 700;
+  margin-bottom: 10px;
+  text-shadow: 2px 3px 6px rgba(0, 0, 0, 0.6);
+}
+
+
+.welcome-content > img {
+  width: 250px;
+  max-width: 75%;
+  height: auto;
+  margin-bottom: 5px;
+  cursor: pointer;
+}
+
+.welcome-content > img:hover {
+    cursor: pointer;
+    transform: scale(1.3);
+    transition: 2s ease;
+}
+
+.welcome-content h3 {
+  font-size: clamp(1rem, 2vw, 1.3rem);
+  font-weight: 600;
+  line-height: 1.4;
+  max-width: 700px;
+}
+
+
+.info-section {
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+  align-items: flex-start;
+  gap: 100px;
+  width: 100%;
+  margin-top: 10px;
+}
+
+
+.info {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+}
+
+
+.info img {
+  width: 150px;
+  height: 150px;
+  object-fit: cover;
+  border-radius: 50px;
+  margin-bottom: 10px;
+}
+
+
+.info h3 {
+  font-size: 1.1rem;
+  font-weight: 600;
+  margin: 0;
+}
+
+
+@media (max-width: 600px) {
+  .welcome-content > img {
+    width: 220px;
+  }
+
+  .info-section {
+    gap: 20px;
+    flex-wrap: wrap;
+  }
+
+  .info img {
+    width: 80px;
+    height: 80px;
+  }
+
+  .info h3 {
+    font-size: 0.9rem;
+  }
+}
