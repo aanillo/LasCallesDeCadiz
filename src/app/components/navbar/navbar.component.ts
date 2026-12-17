@@ -10,6 +10,7 @@ import { Router } from '@angular/router';
 })
 export class NavbarComponent {
   @Input() activeRoute: string = '';
+  menuOpen: boolean = false;
 
   constructor(private router: Router) {
     this.router.events.subscribe(() => {
@@ -24,4 +25,9 @@ export class NavbarComponent {
   goTo(route: string) {
     this.router.navigate([route]);
   }
+
+  toggleMenu() {
+    this.menuOpen = !this.menuOpen;
+  }
+
 }

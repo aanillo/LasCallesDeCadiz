@@ -1,0 +1,274 @@
+.start {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: center;
+  margin-top: 65px;
+  gap: 45px;
+
+  width: 100%;
+  min-height: 170px;
+  padding: 18px 8%;
+  box-sizing: border-box;
+
+  background: linear-gradient(135deg, #c9a875 0%, #e8d2ad 100%);
+  color: #172c46;
+}
+
+.start img {
+  width: 125px;
+  height: 125px;
+  object-fit: contain;
+  background-color: white;
+  border: 3px solid #c9a875;
+  border-radius: 15px;
+}
+
+.start-title h1 {
+  font-size: clamp(1.8rem, 3.5vw, 2.7rem);
+  margin: 0 0 10px;
+  font-weight: 700;
+}
+
+.start-title h2 {
+  font-size: clamp(1rem, 1.8vw, 1.3rem);
+  font-weight: 400;
+  margin: 0;
+  color: #243f5b;
+}
+
+.text1 {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: center;
+  margin-top: 30px;
+}
+
+.info-main {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 25px 30px;
+
+  width: 85%;
+  max-width: 1050px;
+  margin: 25px auto;
+}
+
+.info {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+
+  padding: 15px;
+  background-color: white;
+  border-radius: 15px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.info:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.2);
+}
+
+.info:hover h3 {
+    text-decoration: underline;
+}
+
+.info h3 {
+  font-size: 1.5rem;
+  color: #172c46;
+  margin: 0 0 12px;
+}
+
+.info img {
+  width: 100%;
+  max-width: 420px;
+  height: 230px;
+  object-fit: cover;
+  border-radius: 12px;
+}
+
+.image-container {
+  position: relative;
+  width: 100%;
+  max-width: 420px;
+  overflow: hidden;
+  border-radius: 12px;
+}
+
+.image-container img {
+  display: block;
+  width: 100%;
+  height: 230px;
+  object-fit: cover;
+  transition: transform 0.4s ease;
+}
+
+.image-container:hover img {
+  transform: scale(1.06);
+}
+
+.btn-info {
+  position: absolute;
+  bottom: 40%;
+  left: 50%;
+  transform: translateX(-50%);
+
+  padding: 9px 30px;
+  border: 2px solid #e8d2ad;
+  border-radius: 8px;
+
+  background-color: #172c46;
+  color: #e8d2ad;
+  font-size: 1rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.btn-info:hover {
+  background-color: #c9a875;
+  color: #172c46;
+  border-color: #c9a875;
+}
+
+.info-quizz {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  justify-content: center;
+  margin: 0 auto;
+
+  padding: 15px;
+  width: 65%;
+  background-color: white;
+  border-radius: 15px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.info-quizz:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.2);
+}
+
+.info-quizz:hover h3 {
+    text-decoration: underline;
+}
+
+.info-quizz h3 {
+  font-size: 1.5rem;
+  color: #172c46;
+  margin: 0 0 12px;
+}
+
+.sentences {
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+  align-items: stretch;
+  gap: 30px;
+
+  width: 85%;
+  max-width: 1100px;
+  margin: 40px auto;
+}
+
+.sentence {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+
+  width: 30%;
+  min-height: 150px;
+  padding: 25px 20px;
+  box-sizing: border-box;
+
+  background: linear-gradient(135deg, #172c46 0%, #243f5b 100%);
+  border: 2px solid #c9a875;
+  border-radius: 15px;
+
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.sentence:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.2);
+}
+
+.sentence i {
+  color: #c9a875;
+  font-size: 1rem;
+  margin-bottom: 15px;
+}
+
+.sentence h4 {
+  color: #e8d2ad;
+  font-size: 1rem;
+  font-weight: 500;
+  line-height: 1.5;
+  margin: 0;
+}
+
+@media (max-width: 650px) {
+  .start {
+    flex-direction: column;
+    gap: 15px;
+    text-align: center;
+    padding: 20px 15px;
+  }
+
+  .start img {
+    width: 120px;
+    height: 120px;
+  }
+
+  .start-title {
+    text-align: center;
+  }
+
+  .text1 h4 {
+    width: 90%;
+    align-items: center;
+    justify-content: center;
+  }
+
+  .info-main {
+    grid-template-columns: 1fr;
+    width: 90%;
+    gap: 20px;
+    margin: 25px auto;
+  }
+
+  .info {
+    padding: 12px;
+  }
+
+  .image-container img {
+    height: 210px;
+  }
+
+  .info-quizz {
+    width: 80%;
+  }
+
+  .sentences {
+    flex-direction: column;
+    width: 90%;
+    gap: 20px;
+    margin: 30px auto;
+  }
+
+  .sentence {
+    width: 100%;
+    min-height: 120px;
+  }
+
+}

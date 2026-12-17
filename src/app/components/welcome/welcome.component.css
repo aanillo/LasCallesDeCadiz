@@ -8,6 +8,42 @@
   overflow: hidden;
 }
 
+.side-image {
+  position: absolute;
+  top: 40%;
+  transform: translateY(-50%);
+
+  width: 120px;
+  height: 120px;
+  padding: 10px;
+  box-sizing: border-box;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  background: linear-gradient(135deg, #c9a875 0%, #e8d2ad 100%);
+  border: 2px solid #172c46;
+  border-radius: 15px;
+
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.25);
+  z-index: 1;
+}
+
+.side-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+}
+
+.side-image.left {
+  left: 100px;
+}
+
+.side-image.right {
+  right: 100px;
+}
+
 
 .welcome::before {
   content: "";
@@ -101,6 +137,23 @@
 
 
 @media (max-width: 600px) {
+  .side-image {
+    width: 45px;
+    height: 45px;
+    padding: 5px;
+    top: 45%;
+    transform: none;
+    border-radius: 10px;
+  }
+
+  .side-image.left {
+    left: 10px;
+  }
+
+  .side-image.right {
+    right: 10px;
+  }
+
   .welcome-content > img {
     width: 220px;
   }

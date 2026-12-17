@@ -1,28 +1,25 @@
 <div class="nav">
 
     <div class="logo" (click)="goToStart()">
-        <img src="img/logoLC.png" alt="logo">
-    </div>
+    <img src="/img/logoLC.png" alt="Logo">
+  </div>
 
-    <div class="navbar">
-        <div class="link">
-            <a>Inicio</a>
-        </div>
-        <div class="link">
-            <a>Calles</a>
-        </div>
-        <div class="link">
-            <a>Barrios</a>
-        </div>
-        <div class="link">
-            <a>Enclaves</a>
-        </div>
-        <div class="link">
-            <a>Monumentos</a>
-        </div>
-        <div class="link">
-            <a>Quizz</a>
-        </div>
-    </div>
+  
+  <button class="menu-toggle" (click)="toggleMenu()">
+    <span></span>
+    <span></span>
+    <span></span>
+  </button>
+
+  <div class="navbar" [class.active]="menuOpen">
+    <div class="link"><a>Inicio</a></div>
+    <div class="link"><a>Calles</a></div>
+    <div class="link"><a>Barrios</a></div>
+    <div class="link"><a>Enclaves</a></div>
+    <div class="link"><a>Monumentos</a></div>
+    <div class="link"><a>Quizz</a></div>
+  </div>
 
 </div>
+
+
