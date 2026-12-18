@@ -88,7 +88,7 @@
   width: 100%;
 }
 
-/* Botón hamburguesa: oculto en escritorio */
+
 .menu-toggle {
   display: none;
   flex-direction: column;
@@ -107,6 +107,11 @@
   height: 3px;
   background-color: #e8d2ad;
   border-radius: 3px;
+}
+
+.link.active a {
+  color: #c9a875;
+  text-decoration: underline;
 }
 
 

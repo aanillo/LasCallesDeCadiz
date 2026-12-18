@@ -2,6 +2,7 @@ import { Component } from '@angular/core';
 import { BarrioService } from '../../services/barrio.service';
 import { CommonModule } from '@angular/common';
 import { FormsModule } from '@angular/forms';
+import { Router } from '@angular/router';
 
 @Component({
   selector: 'app-barrios',
@@ -12,8 +13,9 @@ import { FormsModule } from '@angular/forms';
 export class BarriosComponent {
 
   barrios: any[] = [];
+  search: string = '';
 
-  constructor(private service: BarrioService) {}
+  constructor(private service: BarrioService, private router: Router) {}
 
   ngOnInit(): void {
     this.getBarrios();
@@ -24,5 +26,29 @@ export class BarriosComponent {
       this.barrios = data;
     });
   }
+
+  
+  goToBarrio(barrio: any) {
+    this.router.navigate(['/home/barrio', barrio.id]);
+  }
+
+  get filteredBarrio() {
+    return this.barrios.filter(barrio =>
+      barrio.nombre.toLowerCase().includes(this.search.trim().toLowerCase())
+    );
+  }
+
+  showBarrio() {
+    const nombre = this.search.trim().toLowerCase();
+
+    const barrioFind = this.barrios.find(barrio =>
+      barrio.nombre.toLowerCase() === nombre
+    );
+
+    if (barrioFind) {
+      this.goToBarrio(barrioFind);
+    }
+}
+  
 
 }

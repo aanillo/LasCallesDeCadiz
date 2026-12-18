@@ -2,7 +2,7 @@
     {
         "id": 1,
         "nombre": "Centro histórico",
-        "descripcion": "Sin duda el enclave comercial, económico y turístico de la ciudad. Comprende las calles más transitadas y señoriales, como pueden ser Ancha o Columela. Fue el epicentro del comercio en la época del Siglo de Oro.",
+        "descripcion": "Sin duda el enclave comercial, económico y turístico de la ciudad. Comprende las calles más transitadas y señoriales, como pueden ser Ancha o Columela. Fue el epicentro del comercio en la época del Siglo de Oro. Destacan también plazas como Palillero, Libertad o Topete. Actualmente, hay a disposición todo tipo de locales, desde tiendas de ropa, a cafeterías y churrerías, así como tiendas de cosméticos. Es también la zona con más afluencia de público en las fiestas locales, especialmente en Carnaval, donde tienen lugar los carruseles de coros y donde cantan la mayoría de las callejeras, así como en Semana Santa, por donde transcurren la mayoría de las cofradías.",
         "calles": [
             
         ]
@@ -106,6 +106,22 @@
     {
         "id": 13,
         "nombre": "Bahía Blanca",
+        "descripcion": "",
+        "calles": [
+            
+        ]
+    },
+    {
+        "id": 14,
+        "nombre": "La Paz",
+        "descripcion": "",
+        "calles": [
+            
+        ]
+    },
+    {
+        "id": 15,
+        "nombre": "Cerro del Moro",
         "descripcion": "",
         "calles": [
             

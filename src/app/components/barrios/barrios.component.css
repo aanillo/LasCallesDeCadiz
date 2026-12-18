@@ -3,7 +3,6 @@
   min-height: 100vh;
   padding: 40px 8% 60px;
   box-sizing: border-box;
-  background-color: #f5f2eb;
 }
 
 
@@ -35,6 +34,66 @@
   border-radius: 5px;
 }
 
+.search {
+  max-width: 550px;
+  margin: 0 auto 45px;
+  position: relative;
+}
+
+.search input {
+  width: 100%;
+  padding: 15px 50px 15px 22px;
+  box-sizing: border-box;
+
+  border: 2px solid #c9a875;
+  border-radius: 30px;
+
+  background-color: #ffffff;
+  color: #172c46;
+
+  font-size: 1rem;
+  outline: none;
+
+  box-shadow: 0 3px 10px rgba(23, 44, 70, 0.08);
+  transition: all 0.3s ease;
+}
+
+.search input:focus {
+  border-color: #243f5b;
+  box-shadow: 0 4px 14px rgba(23, 44, 70, 0.18);
+}
+
+.search input::placeholder {
+  color: #999;
+}
+
+.search-icon {
+  position: absolute;
+  right: 20px;
+  top: 50%;
+  transform: translateY(-50%);
+  font-size: 1.1rem;
+  pointer-events: none;
+}
+
+.no-results {
+  text-align: center;
+  margin: 30px auto;
+  padding: 15px;
+  color: #243f5b;
+  margin-top: -50px;
+}
+
+.no-results h3 {
+  font-size: 1.4rem;
+  color: #172c46;
+  margin-bottom: 16px;
+}
+
+.no-results p {
+  color: black;
+  font-size: 1rem;
+}
 
 .list {
   display: grid;
@@ -47,7 +106,7 @@
 .list-barrios {
   min-height: 80px;
   background-color: #e8d2ad;
-  border: 1px solid #243f5b;
+  border: 2px solid #243f5b;
   border-radius: 12px;
   display: flex;
   justify-content: center;
@@ -103,8 +162,10 @@
   }
 
   .list-barrios {
-    min-height: 120px;
+    min-height: 60px;
   }
+
+  
 }
 
 @media (max-width: 450px) {

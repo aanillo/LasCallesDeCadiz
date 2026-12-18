@@ -1,0 +1,23 @@
+<div class="barrio">
+
+    <div class="title">
+        <h1>{{ barrio?.nombre?.toLocaleUpperCase() }}</h1>
+    </div>
+
+    <div class="description">
+        <p>{{ barrio?.descripcion }}</p>
+    </div>
+
+    <div class="subtitle">
+        <h2>Calles de {{ barrio?.nombre?.toLocaleUpperCase() }} </h2>
+    </div>
+
+    <div class="list">
+        <div class="list-calles" *ngFor="let calle of calles">
+            <div class="data" (click)="getCallesBarrio(calle)">
+                <h3>{{ calle.nombre }}</h3>
+          </div>
+        </div>
+    </div>
+
+</div>

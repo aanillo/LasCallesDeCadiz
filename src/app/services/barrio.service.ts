@@ -14,4 +14,8 @@ export class BarrioService {
   getBarrios(): Observable<any[]> {
     return this.http.get<any[]>(this.url);
   }
+
+  getBarrio(id: number): Observable<any> {
+    return this.http.get<any>(`${this.url}/${id}`);
+  } 
 }

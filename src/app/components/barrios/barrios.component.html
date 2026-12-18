@@ -4,9 +4,25 @@
         <h1>BARRIOS</h1>
     </div>
 
+    <div class="search">
+        <input 
+            type="text"
+            placeholder="Buscar barrio por nombre..."
+            [(ngModel)]="search",
+            (keyup.enter)="showBarrio()"
+        >
+        <span class="search-icon">🔍</span>
+    </div>
+
+    <div class="no-results" *ngIf="filteredBarrio.length === 0">
+        <h3>¡Búsqueda incorrecta!</h3>
+        <p>No existe ningún barrio con el nombre "{{ search }}".</p>
+        <p>Comprueba el nombre e inténtalo de nuevo.</p>
+    </div>
+
     <div class="list">
         <div class="list-barrios" *ngFor="let barrio of barrios">
-            <div class="data">
+            <div class="data" (click)="goToBarrio(barrio)">
                 <h3>{{ barrio.nombre }}</h3>
           </div>
         </div>
