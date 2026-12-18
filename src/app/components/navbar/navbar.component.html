@@ -12,9 +12,9 @@
   </button>
 
   <div class="navbar" [class.active]="menuOpen">
-    <div class="link"><a>Inicio</a></div>
+    <div class="link" (click)="goTo('/home/')" [class.active]="activeRoute === '/home/' || activeRoute === '/home/index'"><a>Inicio</a></div>
     <div class="link"><a>Calles</a></div>
-    <div class="link"><a>Barrios</a></div>
+    <div class="link" (click)="goTo('/home/barrios')" [class.active]="activeRoute === '/home/clasf'"><a>Barrios</a></div>
     <div class="link"><a>Enclaves</a></div>
     <div class="link"><a>Monumentos</a></div>
     <div class="link"><a>Quizz</a></div>
