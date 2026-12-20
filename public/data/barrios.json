@@ -80,14 +80,6 @@
         ]
     },
     {
-        "id": 10,
-        "nombre": "Paseo Marítimo",
-        "descripcion": "",
-        "calles": [
-            
-        ]
-    },
-    {
         "id": 11,
         "nombre": "Varela",
         "descripcion": "",
@@ -122,6 +114,14 @@
     {
         "id": 15,
         "nombre": "Cerro del Moro",
+        "descripcion": "",
+        "calles": [
+            
+        ]
+    },
+    {
+        "id": 16,
+        "nombre": "Paseo Marítimo",
         "descripcion": "",
         "calles": [
             

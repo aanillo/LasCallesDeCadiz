@@ -1,1 +1,19 @@
-<p>calle-item works!</p>
+<div class="calle">
+
+    <div class="title">
+        <h1>{{ calle?.nombre?.toLocaleUpperCase() }}</h1>
+    </div>
+
+    <div class="subtitle">
+        <h2>Barrio de {{ nombreBarrio }}</h2>
+    </div>
+
+    <div class="description">
+        <p [innerHTML]="calle?.descripcion"></p>
+    </div>
+
+    <div class="img-calle">
+        <img class="img-calle" [src]="calle?.foto" [alt]="calle?.nombre">
+    </div>
+
+</div>
