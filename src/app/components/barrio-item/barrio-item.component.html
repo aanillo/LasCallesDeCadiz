@@ -5,7 +5,7 @@
     </div>
 
     <div class="description">
-        <p>{{ barrio?.descripcion }}</p>
+        <p [innerHTML]="barrio?.descripcion"></p>
     </div>
 
     <div class="subtitle">
@@ -14,8 +14,9 @@
 
     <div class="list">
         <div class="list-calles" *ngFor="let calle of calles">
-            <div class="data" (click)="getCallesBarrio(calle)">
+            <div class="data" (click)="goToCalle(calle)">
                 <h3>{{ calle.nombre }}</h3>
+                <img class="img-calle" [src]="calle?.foto" [alt]="calle?.nombre">
           </div>
         </div>
     </div>

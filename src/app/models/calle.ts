@@ -2,6 +2,7 @@ export interface Calle {
     id: number,
     nombre: string,
     descripcion: string,
-    tipo: 'Calle' | 'Plaza' | 'Avenida'
+    tipo: 'Calle' | 'Plaza' | 'Avenida',
+    foto: string,
     barrioId: number
 }

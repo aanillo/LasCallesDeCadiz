@@ -21,7 +21,8 @@ export class BarrioItemComponent {
   constructor(
     private route: ActivatedRoute,
     private barrioService: BarrioService,
-    private calleService: CalleService
+    private calleService: CalleService,
+    private router: Router
   ) {}
 
   ngOnInit() {
@@ -39,5 +40,9 @@ export class BarrioItemComponent {
     this.calles = data.filter(calle => Number(calle.barrioId) === id);
   });
 }
+
+  goToCalle(calle: any): void {
+    this.router.navigate(['/home/calle', calle.id]);
+  }
 
 }
