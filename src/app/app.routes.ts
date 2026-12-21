@@ -6,6 +6,7 @@ import { BarriosComponent } from './components/barrios/barrios.component';
 import { BarrioItemComponent } from './components/barrio-item/barrio-item.component';
 import { CallesComponent } from './components/calles/calles.component';
 import { CalleItemComponent } from './components/calle-item/calle-item.component';
+import { PersonasComponent } from './components/personas/personas.component';
 
 export const routes: Routes = [
     {path: '', component: WelcomeComponent},
@@ -21,6 +22,7 @@ export const routes: Routes = [
             { path: 'calles', component: CallesComponent },
             { path: 'calle', component: CalleItemComponent },
             { path: 'calle/:id', component: CalleItemComponent },
+            { path: 'personas', component: PersonasComponent },
         ]
     },
 ];

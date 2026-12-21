@@ -13,7 +13,24 @@
     </div>
 
     <div class="img-calle">
-        <img class="img-calle" [src]="calle?.foto" [alt]="calle?.nombre">
+
+        <img
+            class="foto-calle"
+            [src]="calle?.foto"
+            [alt]="calle?.nombre">
+
+        <div class="mapa" *ngIf="calle?.frame">
+            <iframe
+                [src]="mapaUrl"
+                width="100%"
+                height="100%"
+                style="border:0;"
+                allowfullscreen
+                loading="lazy"
+                referrerpolicy="no-referrer-when-downgrade">
+            </iframe>
+        </div>
+
     </div>
 
 </div>

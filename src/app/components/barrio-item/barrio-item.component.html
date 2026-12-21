@@ -8,6 +8,19 @@
         <p [innerHTML]="barrio?.descripcion"></p>
     </div>
 
+   <div class="personas">
+    <h3>Personas ilustres y conocidas del barrio:</h3>
+
+    <div class="list-personas">
+        <div class="persona-card" *ngFor="let persona of personas">
+            <div class="persona-data">
+                <strong>{{ persona.nombre }}</strong>
+                <p>{{ persona.descripcion }}</p>
+            </div>
+        </div>
+    </div>
+</div>
+
     <div class="subtitle">
         <h2>Calles de {{ barrio?.nombre?.toLocaleUpperCase() }} </h2>
     </div>

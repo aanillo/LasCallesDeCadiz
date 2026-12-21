@@ -40,6 +40,25 @@
     margin-bottom: 45px;
 }
 
+.personas {
+    margin-top: 60px;
+    text-align: center;
+    margin-bottom: 45px;
+}
+
+.list-personas {
+    display: grid;
+    grid-template-columns: repeat(6, 1fr);
+    gap: 20px;
+    width: 100%;
+    margin-top: 25px;
+}
+
+.persona-card {   
+    padding: 20px;
+}
+
+
 
 .list {
   display: grid;
@@ -97,4 +116,15 @@
 .data h3:hover {
     color: #172c46;
     text-decoration: underline;
+}
+
+
+@media (max-width: 600px) {
+    .list-personas {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .list-calles {
+      grid-template-columns: repeat(2, 1fr);
+    }
 }

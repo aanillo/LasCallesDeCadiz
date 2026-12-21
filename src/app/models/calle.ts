@@ -4,5 +4,6 @@ export interface Calle {
     descripcion: string,
     tipo: 'Calle' | 'Plaza' | 'Avenida',
     foto: string,
+    frame: string,
     barrioId: number
 }
