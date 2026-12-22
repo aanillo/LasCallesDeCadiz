@@ -16,5 +16,95 @@
         "nombre": "Antonio Rodríguez - Tío de la Tiza",
         "descripcion": "Autor de Carnaval",
         "barrioId": 1
+    },
+    {
+        "id": 4,
+        "nombre": "Felipe Campuzano",
+        "descripcion": "Pianista y compositor",
+        "barrioId": 2
+    },
+    {
+        "id": 5,
+        "nombre": "Antonio Martín",
+        "descripcion": "Autor de Carnaval y compositor",
+        "barrioId": 2
+    },
+    {
+        "id": 6,
+        "nombre": "Manolo Santander",
+        "descripcion": "Autor de Carnaval",
+        "barrioId": 2
+    },
+    {
+        "id": 7,
+        "nombre": "Joaquín Quiñones",
+        "descripcion": "Autor de Carnaval",
+        "barrioId": 3
+    },
+    {
+        "id": 8,
+        "nombre": "Benito Rodríguez - Beni de Cádiz",
+        "descripcion": "Cantaor de flamenco",
+        "barrioId": 3
+    },
+    {
+        "id": 9,
+        "nombre": "David Palomar",
+        "descripcion": "Cantaor de flamenco",
+        "barrioId": 2
+    },
+    {
+        "id": 10,
+        "nombre": "Jesús Bienvenido",
+        "descripcion": "Autor de Carnaval y compositor",
+        "barrioId": 2
+    },
+    {
+        "id": 11,
+        "nombre": "José Luis Figuereo - El Barrio",
+        "descripcion": "Cantautor",
+        "barrioId": 5
+    },
+    {
+        "id": 12,
+        "nombre": "Pedro Romero",
+        "descripcion": "Autor de Carnaval",
+        "barrioId": 5
+    },
+    {
+        "id": 13,
+        "nombre": "Aurelio Sellés",
+        "descripcion": "Cantaor de flamenco",
+        "barrioId": 5
+    },
+    {
+        "id": 14,
+        "nombre": "Chano Lobato",
+        "descripcion": "Cantaor de flamenco",
+        "barrioId": 5
+    },
+    {
+        "id": 15,
+        "nombre": "Mariana Cornejo",
+        "descripcion": "Cantaora y bailaora de flamenco",
+        "barrioId": 5
+    },
+    {
+        "id": 16,
+        "nombre": "Antonia Gilabert - La Perla de Cádiz",
+        "descripcion": "Cantaora de flamenco",
+        "barrioId": 5
+    },
+    {
+        "id": 17,
+        "nombre": "Fermín Salvochea",
+        "descripcion": "Alcalde de Cádiz",
+        "barrioId": 6
+    },
+    {
+        "id": 18,
+        "nombre": "José María González - Kichi",
+        "descripcion": "Alcalde de Cádiz",
+        "barrioId": 2
     }
 ]

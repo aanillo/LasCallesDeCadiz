@@ -183,9 +183,6 @@
 }
 
 @media (max-width: 450px) {
-  .list {
-    grid-template-columns: 1fr;
-  }
 
   .title h1 {
     font-size: 2rem;

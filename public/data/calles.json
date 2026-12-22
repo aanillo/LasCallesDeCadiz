@@ -16,5 +16,68 @@
         "foto": "img/cal/palma.jpeg",
         "frame": "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3206.0105575424723!2d-6.306030324357105!3d36.52973967232514!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0xd0dd15f8601fd95%3A0xf2bba6fce96ea896!2sC.%20Virgen%20de%20la%20Palma%2C%2011002%20C%C3%A1diz!5e0!3m2!1ses!2ses!4v1797854773744!5m2!1ses!2ses",
         "barrioId": 2
+    },
+    {
+        "id": 3,
+        "nombre": "Doctor Gómez Ulla",
+        "descripcion": "<strong>Mariano Gómez Ulla</strong> fue un cirujano militar español, destacado por sus labores en traumatología y medicina en épocas de guerra.<br><br> Esta Avenida, pequeña en cuanto a longitud pero grande en cuando a anchura, está comprendida entre el <strong>Paseo de Carlos III</strong> y <strong>Duque de Nájera</strong>. Una parte pasa por el <strong>barrio del Balón</strong>, pero la mayoría de su extensión pasa por el <strong>barrio del Mentidero</strong>.<br><br> Sin ninguna duda, su enclave más destacado es el <strong>Parque Genovés</strong>, el principal parque y la zona botánica más importante de la ciudad. Dentro de él se encuentra el <strong>Teatro de Verano</strong>.<br><br> Destacan otros edificios y lugares, como el <strong>Colegio Mayor Beato Diego José de Cádiz</strong>, la <strong>Facultad de Filosofía y Letras</strong>, la <strong>Capilla de Jesús Caído</strong> o la <strong>Biblioteca de Humanidades</strong>.",
+        "tipo": "Avenida",
+        "foto": "img/cal/gomezUlla.jpeg",
+        "frame": "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3205.7842228687286!2d-6.30665362435689!3d36.53519977232386!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0xd0dd15c2cf20603%3A0x4868324d3b06312a!2zQXYuIERyLiBHw7NtZXogVWxsYSwgQ8OhZGl6!5e0!3m2!1ses!2ses!4v1797868891166!5m2!1ses!2ses",
+        "barrioId": 3
+    },
+    {
+        "id": 4,
+        "nombre": "San Martín",
+        "descripcion": "El nombre de la plaza viene de <strong>José San Martín</strong>, libertador de Argentina y figura clave en la independencia de América Latina. Gaditano de nacimiento.<br><br> Esta plaza es la más antigua de <strong>Cádiz</strong>, llevando el nombre de <strong>San Martín</strong> desde el <strong>siglo XVII</strong>. También se llamó <strong>La Villa</strong>, <strong>Estopiñán</strong> y <strong>Gutenberg</strong>. <br><br> Comprendida entre las calles <strong>Obispo José María Rancés</strong> y <strong>Posadilla</strong>, muy cercana a el <strong>Arco de la Rosa</strong>. Su edificio más destacado es la <strong>Casa del Almirante</strong>",
+        "tipo": "Plaza",
+        "foto": "img/cal/sanMartin.jpg",
+        "frame": "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3206.035079080091!2d-6.296449424357209!3d36.52914807232615!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0xd0dd3d88fe9309d%3A0x73e22bffce7719fe!2sPl.%20San%20Mart%C3%ADn%2C%2011005%20C%C3%A1diz!5e0!3m2!1ses!2ses!4v1797870498024!5m2!1ses!2ses",
+        "barrioId": 4
+    },
+    {
+        "id": 5,
+        "nombre": "Cuesta de Jabonería",
+        "descripcion": "Famosa y pequeña cuesta que marca el final del barrio de <strong>Santa María</strong>, dese la calle <strong>Santa María</strong> hasta <strong>San Juan de Dios</strong>. Su nombre se debe a una antigua fábrica de jabón instalada en dicha calle.<br><br> Como curiosidad, en esta cuesta, tuvo lugar un rodaje de <strong>La viudita naviera</strong>.<br><br> Actualmente, allí se pueden encontrar puestos de alimentación y una farmacia.",
+        "tipo": "Calle",
+        "foto": "img/cal/jaboneria.jpg",
+        "frame": "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3206.0478039488935!2d-6.295152624357138!3d36.52884107232552!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0xd0dd3d8694dbb35%3A0xf86f30ca1a7245da!2sCta.%20de%20la%20Jaboner%C3%ADa%2C%2011005%20C%C3%A1diz!5e0!3m2!1ses!2ses!4v1797928369101!5m2!1ses!2ses",
+        "barrioId": 5
+    },
+    {
+        "id": 6,
+        "nombre": "Sagasta",
+        "descripcion": "La calle más larga del <strong>Casco Antiguo de Cádiz</strong>, que transita desde el <strong>Campo del Sur</strong> hasta el callejón del <strong>Tinte</strong>, atravesando una zona de la calle el barrio de <strong>la Viña</strong>. Es una de las calles más emblemáticas de la ciudad.<br><br> La calle mantiene el nombre de Sagasta desde <strong>1890</strong>, salvo el periodo de la dictadura. Su nombre es en honor a <strong>Práxedes Mateo-Sagasta</strong>, Presidente a finales del <strong>siglo XIX</strong> y figura importante en la prosperidad del astillero gaditano. A lo largo de la historia, la calle ha tenido numerosos nombres, como <strong>Carmen</strong>, <strong>Capuchinos</strong>, <strong>Amargura</strong>, <strong>Pablo Legote</strong>, <strong>Espronceda</strong>, <strong>Cruces</strong> o <strong>Flores</strong>.<br><br> Cabe destacar su arquitectura, con fachadas de piedra ostionera y elementos barrocos. A día de hoy, existen comercios de todo tipo a lo largo de la calle, como supermercados, mercerías, bares de copas o estancos.",
+        "tipo": "Calle",
+        "foto": "img/cal/sagasta.jpg",
+        "frame": "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3205.9035391639723!2d-6.302074524357031!3d36.53232147232467!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0xd0dd1604cb163d5%3A0xa290061b67cdfe8a!2sC.%20Sagasta%2C%20C%C3%A1diz!5e0!3m2!1ses!2ses!4v1797929304735!5m2!1ses!2ses",
+        "barrioId": 1
+    },
+    {
+        "id": 7,
+        "nombre": "El Palillero",
+        "descripcion": "Espacio emblemático del centro histórico de Cádiz, situado en pleno núcleo urbano y conectado con calles como <strong>Columela</strong> y <strong>Novena</strong>.<br><br> Su historia se remonta al siglo <strong>XVIII</strong> y su nombre viene de que, en aquel siglo, fue un lugar habitual de reunión para los gaditanos para charlar y, como se dice coloquialmente, 'darle al palique', especialmete sobre las noticias que publicaba <strong>La Tormentaira</strong>, importante imprenta en los años posteriores a <strong>Las Cortes de Cádiz</strong>.<br><br> Históricamente, tuvo su peso el ya extinto <strong>Cine Municipal</strong>. Actualmente, el comercio más común son las tiendas de ropa, además de una popular farmacia y la importante <strong>Fundación Municipal de la Mujer</strong>. Además, esta plaza es un lugar de peso en las tradiciones gaditanas, tanto en <strong>Carnaval</strong> como en <strong>Semana Santa</strong>.",
+        "tipo": "Plaza",
+        "foto": "img/cal/palillero.jpg",
+        "frame": "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3205.92334497718!2d-6.298981124357124!3d36.531843672325266!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0xd0dd1618419208b%3A0xb3b976ceb8d5a78d!2sPl.%20del%20Palillero%2C%20C%C3%A1diz!5e0!3m2!1ses!2ses!4v1797930509935!5m2!1ses!2ses",
+        "barrioId": 1
+    },
+    {
+        "id": 8,
+        "nombre": "Conde de O'Reilly",
+        "descripcion": "Su nombre, desde <strong>1895</strong>, es en honor al militar <strong>Alejandro O'Reilly</strong>, quien fuera capitán general de Andalucía y <strong>Gobernador de Cádiz</strong> a finales del siglo <strong>XVIII</strong>. Fue quien impulsó la urbanización del barrio de <strong>San Carlos</strong>.<br><br> Otros nombres de la calle fueron <strong>San Alejandro</strong> y <strong>Dante</strong>.<br><br> La calle está comprendida entre la plaza <strong>Argüelles</strong> y la calle <strong>República el Salvador</strong>.",
+        "tipo": "Calle",
+        "foto": "img/cal/oReilly.jpg",
+        "frame": "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3205.739562675613!2d-6.296009924356908!3d36.53627707232416!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0xd0dd16489fd8efb%3A0x4a479e0c1b754f87!2sC.%20Conde%20de%20O'Reilly%2C%2011004%20C%C3%A1diz!5e0!3m2!1ses!2ses!4v1797933711905!5m2!1ses!2ses",
+        "barrioId": 6
+    },
+    {
+        "id": 9,
+        "nombre": "Benito Pérez Galdós",
+        "descripcion": "Su nombre, desde <strong>1980</strong>, realza la figura del novelista, dramaturgo y político <strong>Benito Pérez Galdós</strong>, quien ha realzado en sus obras la participación de la ciudadanía gaditana ante el asedio de las tropas de Napoleón. La calle también fue nombrada antiguamente <strong>Sacramento</strong>, <strong>Avenida de Wilson</strong>, o <strong>General Mola</strong>.<br><br> Esta calle fue el <strong>Asilo de las Hermanitas de los Pobres</strong>, hasta que se construyeron pisos ante la escasez de viviendas.<br><br> A día de hoy, destaca la asociación de vecinos de <i>los patios</i>, con su famosa baguetería, el <strong>Real Club de Tenis</strong> y el <strong>Centro del alumnado de la UCA</strong>.",
+        "tipo": "Calle",
+        "foto": "img/cal/oReilly.jpg",
+        "frame": "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3205.8396765408547!2d-6.306415924356884!3d36.53386207232441!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0xd0dd15e6281f255%3A0xc99a7d762a784de2!2zQy4gQmVuaXRvIFDDqXJleiBHYWxkw7NzLCBDw6FkaXo!5e0!3m2!1ses!2ses!4v1797934389157!5m2!1ses!2ses",
+        "barrioId": 7
     }
 ]

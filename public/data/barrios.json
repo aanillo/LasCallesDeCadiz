@@ -2,7 +2,7 @@
     {
         "id": 1,
         "nombre": "El Centro",
-        "descripcion": "Sin duda el enclave comercial, económico y turístico de la ciudad. Comprende las calles más transitadas y señoriales, como pueden ser <strong>Ancha</strong> o <strong>Columela</strong>. Fue el epicentro del comercio en la época del <strong>Siglo de Oro</strong>. Destacan también plazas como <strong>Palillero</strong>, <strong>Mina</strong>, <strong>San Antonio</strong>, <strong>Libertad</strong> o <strong>Topete</strong>, al igual que la <strong>Torre Tavira</strong>, la <strong>Santa Iglesia Catedral de Cádiz</strong>, el <strong>Oratorio de San Felipe Neri</strong> y el actual <strong>Museo del Carnaval</strong>.<br><br> Actualmente, hay a disposición todo tipo de locales, desde tiendas de ropa, a cafeterías y churrerías, así como tiendas de cosméticos.<br><br> Es también la zona con más afluencia de público en las fiestas locales, especialmente en <strong>Carnaval</strong>, donde tienen lugar los carruseles de coros y donde cantan la mayoría de las agrupaciones callejeras, así como en <strong>Semana Santa</strong>, por donde transcurren la mayoría de las cofradías.",
+        "descripcion": "Sin duda el enclave comercial, económico y turístico de la ciudad. Comprende las calles más transitadas y señoriales, como pueden ser <strong>Ancha</strong> o <strong>Columela</strong>. El entorno de la calle <strong>Ancha</strong> fue el enclave del comercio en la época del <strong>Siglo de Oro</strong>, época de riqueza de la ciudad. Destacan también plazas como <strong>Palillero</strong>, <strong>Mina</strong>, <strong>San Antonio</strong>, <strong>Libertad</strong> o <strong>Topete</strong>, al igual que la <strong>Torre Tavira</strong>, la <strong>Santa Iglesia Catedral de Cádiz</strong>, el <strong>Oratorio de San Felipe Neri</strong> que fue el lugar de <strong>La Constitución de 1812</strong> y el actual <strong>Museo del Carnaval</strong>, predominando en sus edificios el estilo barroco.<br><br>Fue epicentro de los puntos de encuentro y tertulias de la ciudadanía.<br><br> Actualmente, hay a disposición todo tipo de locales, desde tiendas de ropa, a cafeterías y churrerías, así como tiendas de cosméticos.<br><br> Es también la zona con más afluencia de público en las fiestas locales, especialmente en <strong>Carnaval</strong>, donde tienen lugar los carruseles de coros y donde cantan la mayoría de las agrupaciones callejeras, así como en <strong>Semana Santa</strong>, por donde transcurren la mayoría de las cofradías.",
         "calles": [
             
         ]
@@ -10,7 +10,7 @@
     {
         "id": 2,
         "nombre": "La Viña",
-        "descripcion": "Barrio emblemático e histórico, además, junto con <strong>Santa María</strong>, el barrio con mayor sentimiento de identidad y pertenencia por parte de sus vecinos. Comprende desde la zona de la playa de <strong>la Caleta</strong> hasta la calle <strong>San Rafael</strong> y la plaza <strong>Libertad</strong>. Incluyo aquí las calles del denominado barrio de <strong>San Juan</strong>, ya que existe debate sobre si la zona es perteneciente a la Viña o no.<br><br> Inicialmente, el barrio fue una zona de viñedos y huertas, de ahí su nombre, hasta que entre los siglos <strong>XVI</strong> y <strong>XVII</strong> se produjo su urbanización.<br><br> Destacan la estrechez de sus calles, la decoración de los balcones, la gastronomía, plazas como la <strong>Cruz Verde</strong> o <strong>Tío de la Tiza</strong>, así como la <strong>Iglesia de La Palma</strong>. Es sin duda el barrio más importante en la historia del <strong>Carnaval</strong>, ya que es el que ha dado lugar al nacimiento del mayor número tanto de grandes autores como de intérpretes de las coplas.",
+        "descripcion": "Barrio emblemático e histórico, además, junto con <strong>Santa María</strong>, el barrio con mayor sentimiento de identidad y pertenencia por parte de sus vecinos. Comprende desde la zona de la playa de <strong>la Caleta</strong> hasta la calle <strong>San Rafael</strong> y la plaza <strong>Libertad</strong>. Incluyo aquí las calles del denominado barrio de <strong>San Juan</strong>, ya que existe debate sobre si la zona es perteneciente a la Viña o no. El barrio se extiende desde <strong>la Caleta</strong> y <strong>el Campo del Sur</strong>, hasta la plaza de la <strong>Libertad</strong>, teniendo su epicentro en los alrededores de la calle <strong>Virgen de la Palma</strong>.<br><br> Inicialmente, el barrio fue una zona de viñedos y huertas, de ahí su nombre, hasta que entre los siglos <strong>XVI</strong> y <strong>XVII</strong> se produjo su urbanización.<br><br> Destacan la estrechez de sus calles, la decoración de los balcones, la gastronomía, plazas como la <strong>Cruz Verde</strong> o <strong>Tío de la Tiza</strong>, así como la <strong>Iglesia de La Palma</strong>. Es sin duda el barrio más importante en la historia del <strong>Carnaval</strong>, ya que es el que ha dado lugar al nacimiento del mayor número tanto de grandes autores como de intérpretes de las coplas.",
         "calles": [
             
         ]
@@ -18,7 +18,7 @@
     {
         "id": 3,
         "nombre": "El Mentidero",
-        "descripcion": "Barrio emblemático, situado entre la <strong>Alameda</strong>, el <strong>Parque Genovés</strong>, el <strong>Gran Teatro Falla</strong> hasta llegar a las ya céntricas plazas de <strong>San Antonio</strong> y <strong>Mina</strong>.<br><br> Antes de su urbanización durante el siglo <strong>XVIII</strong>, fue una zona de huertas.<br><br> Su nombre se debe a que, antiguamente, se instaló un humilladero con la denominada Cruz de la Verdad, en lo que actualmente es la <strong>Plaza del Mentidero</strong>. Dicho lugar se convirtió en un punto de reunión de personas y de tertulias informales, era el lugar para difundir rumores inciertos. Con el tiempo, el nombre de <strong>Mentidero</strong> se extendió al barrio.<br><br> Entre sus lugares destacados, nos encontramos con la peculiaridad de sus calles estrechas, el <strong>Parque Genovés</strong> que es punto de vegetación más importante de la ciudad, la <strong>Iglesia del Carmen</strong>, destacando la devoción del barrio hacia la <strong>Virgen del Carmen</strong> y su larga <strong>Alameda</strong> con su espectacular paseo con entorno colonial y con un balcón al mar único.",
+        "descripcion": "Barrio emblemático, situado entre la <strong>Alameda</strong>, el <strong>Parque Genovés</strong>, el <strong>Gran Teatro Falla</strong> hasta llegar a las ya céntricas plazas de <strong>San Antonio</strong> y <strong>Mina</strong>.<br><br> Antes de su urbanización durante el siglo <strong>XVIII</strong>, fue una zona de huertas.<br><br> Su nombre se debe a que, antiguamente, se instaló un humilladero con la denominada Cruz de la Verdad, en lo que actualmente es la <strong>Plaza del Mentidero</strong>. Dicho lugar se convirtió en un punto de reunión de personas y de tertulias informales, era el lugar para difundir rumores inciertos. Con el tiempo, el nombre de <strong>Mentidero</strong> se extendió al barrio. La plaza sigue siendo a día de hoy el lugar más importante del barrio.<br><br> Entre sus lugares destacados, nos encontramos con la peculiaridad de sus calles estrechas, el <strong>Parque Genovés</strong> que es punto de vegetación más importante de la ciudad, la <strong>Iglesia del Carmen</strong>, destacando la devoción del barrio hacia la <strong>Virgen del Carmen</strong> y su larga <strong>Alameda</strong> con su espectacular paseo con entorno colonial y con un balcón al mar único.",
         "calles": [
             
         ]
@@ -26,7 +26,7 @@
     {
         "id": 4,
         "nombre": "El Pópulo",
-        "descripcion": "",
+        "descripcion": "El barrio más antiguo de <strong>Cádiz</strong>, con un importante peso en su historia, especialmente en la época romana.<br><br> Su origen, a nivel urbanístico, se remonta al <strong>siglo XIII</strong>, cuando el rey <strong>Alfonso X</strong> construyó una villa dentro de un recinto amurallado, con calles y plazas muy pequeñas y estrechas.<br><br> Su nombre se debe a un cuadro de la Virgen instalado en una puerta de las murallas en el <strong>siglo XVI</strong>, donde se podía leer <i>Ora Pro Populo</i>. De las entradas al barrio en aquella época, a día de hoy se siguen conservando los tres arcos, el <strong>Arco de la Rosa</strong>, el <strong>Arco del Pópulo</strong> y el <strong>Arco de los Blancos</strong>.<br><br> De entre sus edificios antiguos y emblemáticos, destacan el <strong>Ayuntamiento de Cádiz</strong>, la <strong>Iglesia de Santa Cruz</strong> y la <strong>Casa del Almirante</strong><br><br> Además, actualmente un barrio que ha apostado por el ocio nocturno y por actividades para darle vida, como son los mercados medievales o las noches de Carnaval callejero. Además, se está promoviendo la conservación del patrimonio histórico.",
         "calles": [
             
         ]
@@ -34,7 +34,7 @@
     {
         "id": 5,
         "nombre": "Santa María",
-        "descripcion": "",
+        "descripcion": "El segundo barrio más antiguo de la ciudad, cuando en el <strong>siglo XV</strong> la villa del <strong>Pópulo</strong> comenzó a desbordarse. Su nombre proviene de la Capilla de Santa María, actualmente <strong>Convento de Santa María</strong>.<br><br> Históricamente, debido a su cercanía a el Puerto, fue un barrio marítimo y de familias comerciantes, lo que dejó una herencia barroca y señorial.<br><br> Comprende desde las <strong>Puertas de Tierra</strong> hasta el barrio del <strong>Pópulo</strong>.<br><br> Es un barrio con mucha identidad por parte de sus vecinos, los cuales lo llaman cariñosamente <i>El Barrio</i>. Tiene dos de las grandes devociones de la ciudad, siendo el <strong>Nazareno</strong> y la <strong>Virgen del Rosario</strong>, Patrona de la ciudad. Además, históricamente ha sido la cuna del flamenco en <strong>Cádiz</strong>, teniendo como centros dedicados a el flamenco y a la cultura <strong>Peña Flamenca La Perla de Cádiz</strong> y <strong>El Centro Municipal de Arte Flamenco la Merced</strong>.",
         "calles": [
             
         ]
@@ -42,7 +42,7 @@
     {
         "id": 6,
         "nombre": "San Carlos",
-        "descripcion": "",
+        "descripcion": "Construido a finales del siglo <strong>XVIII</strong> e impulsado por el gobernador de Cádiz <strong>Conde O'Reilly</strong>. Dicha construcción se realizó con un estilo urbanístico diferente al que ya existía en el resto de la ciudad, apostando por un estilo diferente al barroco, apostando además por calles rectas y manzanas regulares.<br><br> Fue el <strong>primer municipio</strong> de Cádiz, es decir, el primer territorio en tener ordenanzas municipales.<br><br> Con influencia marítima, este barrio aporta un elenco de monumentos y elementos arquitectónicos, como son la <strong>muralla de San Carlos</strong>, el <strong>Arco de San Carlos</strong> y la <strong>Plaza de España</strong> con su majestuoso <strong>Monumento a las Cortes de Cádiz</strong>.<br><br> Aquí incluyo las calles de la zona denominada como 'Tres Carabelas'.<br><br> Cabe destacar también que, recientemente, la zona de la <strong>Punta de San Felipe</strong> ha sido y es la zona de ocio nocturno más importante de la ciudad.",
         "calles": [
             
         ]
@@ -50,7 +50,7 @@
     {
         "id": 7,
         "nombre": "El Balón",
-        "descripcion": "",
+        "descripcion": "Barrio pequeño pero siendo un enclave muy importante de la ciudad, comprendiendo desde el exterior la zona del <strong>Parque Genovés</strong> y <strong>la Caleta</strong> hasta el <strong>Falla</strong> y la calles <strong>San Rafael</strong> y <strong>Rosa</strong>. <br><br> Su origen se remonta a finales del siglo <strong>XVIII</strong> y principios del <strong>XIX</strong>, con una urbanización planificada por el arquitecto <strong>Torcuato Benjumeda</strong>. Antes de la urbanización, era un depósito de polvorines militares.<br><br> Su actual nombre proviene por un juego de pelota que se practicaba allí, similar a la pelota vasca.<br><br> Entre sus negocios históricos, destacan la <strong>Fábrica de Electricidad</strong> que hizo que en <strong>1891</strong> Cádiz fuese la primera capital española con alumbrado eléctrico, y el <strong>Hospital de Mora</strong>, que actualmente es la <strong>Facultad de Empresariales</strong>.<br><br> A día de hoy, es un barrio residencial que sigue apostando por el comercio local. Destacan la <strong>Facultad de Empresariales</strong>, la <strong>Facultad de Recursos Humanos</strong>, la playa de <strong>la Caleta</strong> y yo incluyo en este barrio al <strong>Gran Teatro Falla</strong>, importantísimo Teatro que acoge a todo tipo de espectáculos y famoso por ser el lugar donde se desarrolla el <strong>COAC</strong>.",
         "calles": [
             
         ]
@@ -122,6 +122,14 @@
     {
         "id": 16,
         "nombre": "Paseo Marítimo",
+        "descripcion": "",
+        "calles": [
+            
+        ]
+    },
+    {
+        "id": 17,
+        "nombre": "San Severiano",
         "descripcion": "",
         "calles": [
             
